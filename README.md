@@ -28,7 +28,8 @@ sudo apt-get update -y
 sudo apt-get install qemu-utils -y
 mkdir openwrt && cd openwrt
 wget https://archive.openwrt.org/releases/25.12.1/targets/armsr/armv8/openwrt-25.12.1-armsr-armv8-generic-ext4-combined-efi.img.gz
-qemu-img  convert -f raw -O qcow2 openwrt-25.12.1-armsr-armv8-generic-ext4-combined-efi.img.gz openwrt25.12.1.qcow2
+gunzip openwrt-25.12.1-armsr-armv8-generic-ext4-combined-efi.img.gz
+qemu-img  convert -f raw -O qcow2 openwrt-25.12.1-armsr-armv8-generic-ext4-combined-efi.img openwrt25.12.1.qcow2
 ```
 Now in the same repository, create a file `metadata.yaml` with this content :
 ```yaml
