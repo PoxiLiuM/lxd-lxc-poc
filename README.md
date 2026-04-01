@@ -114,7 +114,7 @@ uci set network.wan.dns='8.8.8.8'
 uci commit network
 /etc/init.d/network restart
 ```
-You can now check with `ip addr` that the `eth0` connection is UP. Otherwise, use `ip link set eth0 UP`. If you don't have any IP address, you can type `udhcpc -i eth0` to contact the remote DHCP server in order to have one IP.
+You can now check with `ip addr` that the `eth0` connection is UP. Otherwise, use `ip link set eth0 up`. If you don't have any IP address, you can type `udhcpc -i eth0` to contact the remote DHCP server in order to have one IP.
 
 Congratulations, you can now `ping -c 3 google.com` and see that it works !
 
